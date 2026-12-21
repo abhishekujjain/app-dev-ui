@@ -6,15 +6,15 @@ Website search engine optimization is different from Google Play App Store Optim
 
 | Android app | Main website page | Google Play package |
 | --- | --- | --- |
-| GPS camera | https://www.intelligentmind.online/geo-camera-map.html | `online.intelligentmind.gpscamera` |
-| Local Map GPS Direction | https://www.intelligentmind.online/local-map.html | `online.intelligentmind.localplacesmap` |
+| GPS Camera - Geo Stamp | https://www.intelligentmind.online/geo-camera-map.html | `online.intelligentmind.gpscamera` |
+| Local Map | https://www.intelligentmind.online/local-map.html | `online.intelligentmind.localplacesmap` |
 | Digital Compass | https://www.intelligentmind.online/digital-compass.html | `online.intelligentmind.compass` |
-| GPS Coordinates | https://www.intelligentmind.online/lat-long.html | `online.intelligentmind.latlong` |
-| Local Weather Forecast | https://www.intelligentmind.online/mausam.html | `online.intelligentmind.mausam` |
+| Latitude Longitude | https://www.intelligentmind.online/lat-long.html | `online.intelligentmind.latlong` |
+| Local Weather：Weather Forecast | https://www.intelligentmind.online/mausam.html | `online.intelligentmind.mausam` |
 | ABC Kids Learn | https://www.intelligentmind.online/abc-kids-learn.html | `online.intelligentmind.alphabetskids` |
 | Ludo Champs Game | https://www.intelligentmind.online/ludo-champs-game.html | `online.intelligentmind.ludogame` |
 
-Older alias pages remain live but reference their canonical app pages and are excluded from the XML sitemap to avoid competing duplicate URLs.
+Older aliases now use immediate HTML redirects with a canonical link and a visible fallback. GitHub Pages does not provide configurable HTTP 301 redirects for these files. They are excluded from the sitemap and internal navigation.
 
 ## Google Play Console checklist (manual)
 
@@ -37,3 +37,7 @@ Official references:
 - https://support.google.com/googleplay/android-developer/answer/9898842
 - https://support.google.com/googleplay/android-developer/answer/9958766
 - https://developers.google.com/search/docs/appearance/structured-data/software-app
+
+## Store listing drafts (English)
+
+See [PLAY-STORE-LISTINGS.md](PLAY-STORE-LISTINGS.md) for seven prepared listings. Website names currently match the observed public store titles; update them after any proposed title changes are published. Search terms are hypotheses, not measured search volume or guaranteed ranks. No private console changes have been made by this PR.
