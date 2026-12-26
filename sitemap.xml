@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.intelligentmind.online/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://www.intelligentmind.online/assets/geo-camera-map.png</image:loc>
     </image:image>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://www.intelligentmind.online/geo-camera-map.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.intelligentmind.online/assets/geo-camera-map.png</image:loc></image:image>
   </url>
   <url>
@@ -38,12 +38,12 @@
   </url>
   <url>
     <loc>https://www.intelligentmind.online/digital-compass.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.intelligentmind.online/assets/digital-compass.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.intelligentmind.online/lat-long.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.intelligentmind.online/assets/lat-long.png</image:loc></image:image>
   </url>
   <url>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://www.intelligentmind.online/local-map.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://www.intelligentmind.online/assets/local-map.png</image:loc>
     </image:image>
@@ -79,4 +79,21 @@
     <loc>https://www.intelligentmind.online/privacypolicy.html</loc>
     <lastmod>2026-08-01</lastmod>
   </url>
+  <url>
+    <loc>https://www.intelligentmind.online/how-to-geotag-photos.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.intelligentmind.online/how-to-find-latitude-longitude.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.intelligentmind.online/how-to-use-digital-compass.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.intelligentmind.online/how-to-find-nearby-places.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>
+

@@ -4,8 +4,8 @@
   <meta name="google-adsense-account" content="ca-pub-8766249438472510">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Android Apps by Intelligent mind | GPS, Weather, Maps, Kids &amp; Ludo</title>
-  <meta name="description" content="Explore Android apps by Intelligent mind: GPS Camera - Geo Stamp, Local Map, Digital Compass, Latitude Longitude, Local Weather, ABC Kids Learn and Ludo Champs Game." />
+  <title>Android GPS, Geo Camera, Maps &amp; Compass Apps | Intelligent mind</title>
+  <meta name="description" content="Explore free Android apps for GPS camera geo tags, local places, latitude and longitude, digital compass, weather, learning and games from Intelligent mind." />
   <meta name="application-name" content="Intelligent mind Apps" />
 
   <meta name="theme-color" content="#0b0f1a" />
@@ -16,8 +16,8 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Intelligent mind Android Apps | GPS Camera - Geo Stamp, Weather, Maps & GPS" />
-  <meta property="og:description" content="Seven free Android apps: GPS Camera - Geo Stamp, local weather forecasts, nearby places, compass navigation, GPS coordinates, ABC Kids Learn, and Ludo Champs Game." />
+  <meta property="og:title" content="Android GPS, Geo Camera, Maps &amp; Compass Apps | Intelligent mind" />
+  <meta property="og:description" content="Explore free Android apps for GPS camera geo tags, local places, latitude and longitude, digital compass, weather, learning and games from Intelligent mind." />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.intelligentmind.online/" />
@@ -27,8 +27,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Intelligent mind Android Apps | GPS Camera - Geo Stamp, Weather, Maps & GPS" />
-  <meta name="twitter:description" content="Seven free Android apps: GPS Camera - Geo Stamp, local weather forecasts, nearby places, compass navigation, GPS coordinates, ABC Kids Learn, and Ludo Champs Game." />
+  <meta name="twitter:title" content="Android GPS, Geo Camera, Maps &amp; Compass Apps | Intelligent mind" />
+  <meta name="twitter:description" content="Explore free Android apps for GPS camera geo tags, local places, latitude and longitude, digital compass, weather, learning and games from Intelligent mind." />
 
   <meta name="twitter:image" content="https://www.intelligentmind.online/assets/local-map.png" />
 
@@ -469,14 +469,16 @@
     }
 
     /* ── Scroll animations ───────────────────────────────────────── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity .6s ease, transform .6s ease;
+    /* Core content is visible before JavaScript, even if a visitor never scrolls. */
+    .reveal { opacity: 1; }
+    .reveal.visible { animation: reveal-in .6s ease both; }
+    @keyframes reveal-in {
+      from { transform: translateY(12px); }
+      to { transform: none; }
     }
-    .reveal.visible {
-      opacity: 1;
-      transform: none;
+    #maps-guide a, #gps-guides a { color: #9ebeff; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal.visible { animation: none; }
     }
   </style>
   
@@ -552,6 +554,7 @@
       <a href="#features">Features</a>
       <a href="#how-it-works">How It Works</a>
       <a href="#faq">FAQ</a>
+      <a href="#gps-guides">GPS Guides</a>
       <a href="#web-tools">Web Tools</a>
       <a href="#tech">Tech Stack</a>
     </div>
@@ -568,9 +571,9 @@
     </span>
     <h1>
       Free Android<br/>
-      <span class="gradient-text">Maps, GPS & Games</span>
+      <span class="gradient-text">GPS Camera, Maps &amp; Compass</span>
     </h1>
-    <p>Discover nearby places, check the weather, learn the alphabet, find GPS coordinates, and enjoy classic Ludo — all with free apps from Intelligent mind.</p>
+    <p>Geo tag photos with a GPS camera, find local places, check latitude and longitude, and find your direction with a digital compass. Explore weather, learning and games too — all from Intelligent mind.</p>
 
     <div class="hero-actions">
       <a href="#apps" class="btn btn-primary">
@@ -587,9 +590,9 @@
 <!-- SEO support copy with keyword-relevant headings -->
 <section class="section" id="maps-guide" style="padding-top:20px;">
   <div class="container reveal" style="max-width:980px;">
-    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:10px;">Free Android Apps for Weather, Maps, GPS Coordinates, Kids Learning &amp; Games</h2>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:10px;">GPS Camera, Local Places, Latitude Longitude &amp; Compass Apps for Android</h2>
     <p style="color:var(--muted);font-size:.95rem;">
-      Intelligent mind offers seven practical Android apps on Google Play: <strong>GPS Camera - Geo Stamp</strong>, <strong>Local Map</strong>, <strong>Digital Compass</strong>, <strong>Latitude Longitude</strong>, <strong>Local Weather：Weather Forecast</strong>, <strong>ABC Kids Learn</strong>, and <strong>Ludo Champs Game</strong>.
+      Intelligent mind offers seven practical Android apps on Google Play: <a href="geo-camera-map.html"><strong>GPS Camera – Geo Stamp</strong></a>, <a href="local-map.html"><strong>Local Map – Local Places</strong></a>, <a href="digital-compass.html"><strong>Digital Compass</strong></a>, <a href="lat-long.html"><strong>Latitude Longitude Finder</strong></a>, <strong>Local Weather：Weather Forecast</strong>, <strong>ABC Kids Learn</strong>, and <strong>Ludo Champs Game</strong>.
 
     </p>
   </div>
@@ -640,10 +643,10 @@
         <div class="app-card-banner banner-lat"><img class="app-banner-image" src="assets/geo-camera-map.png" alt="GPS Camera - Geo Stamp app icon"></div>
         <div class="app-card-body">
           <div class="app-icon-row"><div class="app-icon-wrap"><img class="app-icon-image" src="assets/geo-camera-map.png" alt="GPS Camera - Geo Stamp app icon"></div><div><div class="app-name">GPS Camera - Geo Stamp <span style="font-size:.75rem;color:var(--teal);font-weight:500">(Geo Camera Map)</span></div><div class="app-pkg">online.intelligentmind.gpscamera</div></div></div>
-          <p class="app-desc">Add location stamps to photos and videos, including coordinates, a map, address, date, time and weather. Also known as Geo Camera Map.</p>
+          <p class="app-desc">Geo tag photos and videos with visible GPS coordinates, a location map, address, date, time and weather. Also known as Geo Camera Map.</p>
           <ul class="feature-list"><li><span class="ico">✓</span>Live location overlay with map and address</li><li><span class="ico">✓</span>GPS coordinates, Plus Code, date and time stamps</li><li><span class="ico">✓</span>Photo and video mode with customizable templates</li><li><span class="ico">✓</span>Ideal for site work, travel and documentation</li></ul>
           <div class="tags-row"><span class="chip">GPS Camera</span><span class="chip">Geotag</span><span class="chip">Map Stamp</span><span class="chip">Free</span></div>
-          <div class="app-actions"><a class="btn btn-ghost" href="geo-camera-map.html">Learn more</a><a class="btn btn-play gplay-badge" href="https://play.google.com/store/apps/details?id=online.intelligentmind.gpscamera" target="_blank" rel="noopener"><div><small>Get it on</small><strong>Google Play</strong></div></a></div>
+          <div class="app-actions"><a class="btn btn-ghost" href="geo-camera-map.html">GPS Camera details</a><a class="btn btn-play gplay-badge" href="https://play.google.com/store/apps/details?id=online.intelligentmind.gpscamera" target="_blank" rel="noopener"><div><small>Get it on</small><strong>Google Play</strong></div></a></div>
         </div>
       </div>
 
@@ -754,7 +757,7 @@
           </div>
 
           <div class="app-actions">
-            <a class="btn btn-ghost" href="local-map.html">Learn more</a>
+            <a class="btn btn-ghost" href="local-map.html">Local places details</a>
             
             <a class="btn btn-play gplay-badge" href="https://play.google.com/store/apps/details?id=online.intelligentmind.localplacesmap" target="_blank" rel="noopener">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -790,7 +793,7 @@
           </div>
 
           <p class="app-desc">
-            Simple, accurate digital compass for everyday direction and orientation. Check your heading while hiking, travelling, or navigating unfamiliar places.
+            Sensor-based digital compass for everyday direction and orientation. Check your heading while hiking, travelling, or navigating unfamiliar places.
           </p>
 
           <ul class="feature-list">
@@ -808,7 +811,7 @@
           </div>
 
           <div class="app-actions">
-            <a class="btn btn-ghost" href="digital-compass.html">Learn more</a>
+            <a class="btn btn-ghost" href="digital-compass.html">Compass details</a>
             
             <a class="btn btn-play gplay-badge" href="https://play.google.com/store/apps/details?id=online.intelligentmind.compass" target="_blank" rel="noopener">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.18 23.4a2 2 0 0 1-1.18-1.8V2.4A2 2 0 0 1 3.18.6l12.16 11.4L3.18 23.4z" fill="#EA4335"/><path d="M16.82 15.4L5.5 21.9l10.34-6.1 1-.4z" fill="#FBBC05"/><path d="M20.5 12a2 2 0 0 1-1.04 1.76l-2.64 1.64-2.66-2.5 2.66-2.5 2.64 1.64A2 2 0 0 1 20.5 12z" fill="#4285F4"/><path d="M5.5 2.1l11.32 6.5-1-.4L5.5 2.1z" fill="#34A853"/></svg>
@@ -919,7 +922,7 @@
           </div>
 
           <div class="app-actions">
-            <a class="btn btn-ghost" href="lat-long.html">Learn more</a>
+            <a class="btn btn-ghost" href="lat-long.html">Coordinates details</a>
             
             <a class="btn btn-play gplay-badge" href="https://play.google.com/store/apps/details?id=online.intelligentmind.latlong" target="_blank" rel="noopener">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -1048,6 +1051,34 @@
   </div>
 </section>
 
+<!-- GPS Guides -->
+<section class="section" id="gps-guides">
+  <div class="container">
+    <div class="section-head">
+      <h2>GPS, Geo Tagging &amp; Navigation Guides</h2>
+      <p>Practical help for locating places, geo tagging photos, sharing coordinates and using a compass.</p>
+    </div>
+    <div class="features-grid">
+      <article class="feat-card reveal">
+        <h3><a href="how-to-geotag-photos.html">How to geo tag photos on Android</a></h3>
+        <p>Learn how to geo tag photos on Android, choose between GPS metadata and visible location stamps, and check your location before sharing a picture.</p>
+      </article>
+      <article class="feat-card reveal">
+        <h3><a href="how-to-find-latitude-longitude.html">How to find latitude and longitude coordinates</a></h3>
+        <p>Learn how to find GPS coordinates for your current location or another map point, read decimal degrees and DMS, and share a location correctly.</p>
+      </article>
+      <article class="feat-card reveal">
+        <h3><a href="how-to-use-digital-compass.html">How to use and calibrate a digital compass</a></h3>
+        <p>Learn how to read compass directions and degrees, calibrate your Android compass, understand magnetic north and avoid common compass errors.</p>
+      </article>
+      <article class="feat-card reveal">
+        <h3><a href="how-to-find-nearby-places.html">How to find nearby places and GPS directions</a></h3>
+        <p>Find nearby restaurants, cafés, ATMs and petrol stations on Android. Learn how to use a local map, check distances and choose a suitable destination.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ── FAQ ────────────────────────────────────────────────────── -->
 <section class="section" id="faq" style="background: rgba(255,255,255,.018);">
   <div class="container">
@@ -1106,8 +1137,6 @@
     </div>
   </div>
 </section>
-
-</main>
 
 <!-- ── Features ───────────────────────────────────────────────── -->
 <section class="section" id="features" style="background: rgba(255,255,255,.018);">
@@ -1413,6 +1442,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- ── Footer ─────────────────────────────────────────────────── -->
 <footer>
   <div class="container footer-inner">
@@ -1469,16 +1500,18 @@
     });
   });
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        observer.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  }
 </script>
 </body>
 </html>
+
